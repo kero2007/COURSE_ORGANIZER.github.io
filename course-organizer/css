@@ -1,0 +1,10 @@
+@media (max-width: 600px) {
+    nav a {
+        display: block;
+        margin: 5px;
+    }
+
+    table {
+        width: 100%;
+    }
+}
